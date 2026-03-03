@@ -1,0 +1,45 @@
+{
+  "name": "env-diff",
+  "version": "1.0.0",
+  "description": "Compare environment variables between .env files — find missing keys without exposing values",
+  "type": "module",
+  "bin": {
+    "env-diff": "./index.js",
+    "ediff": "./index.js"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "zero-dependencies",
+    "env",
+    "dotenv",
+    "diff",
+    "security",
+    "environment",
+    "devops",
+    "twelve-factor"
+  ],
+  "author": "NickCirv",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NickCirv/env-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NickCirv/env-diff/issues"
+  },
+  "homepage": "https://github.com/NickCirv/env-diff#readme"
+}

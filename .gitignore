@@ -1,0 +1,6 @@
+node_modules/
+test1.env
+test2.env
+test.template.env
+*.local.env
+.DS_Store
