@@ -1,3 +1,5 @@
+![Banner](banner.svg)
+
 # env-diff
 
 Compare environment variables between `.env` files. Find missing, extra, or changed keys — **without ever exposing actual values**.
